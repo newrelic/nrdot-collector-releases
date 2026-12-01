@@ -1,0 +1,12 @@
+2.10.0:
+  features:
+    - summary: "Bump `nrmysqlreceiver`, `nroracledbreceiver`, `nrpostgresqlreceiver` and `nrsqlserverreceiver` to v0.165.2"
+      description: '- For the list of changes to these components, refer to [their changelog](https://github.com/newrelic-forks/opentelemetry-collector-contrib/blob/receiver/nrsqlserverreceiver/v0.165.2/NR_CHANGELOG.md).'
+      issues:
+        - 710
+    - summary: "Bump otel component versions from v0.164.0 to v0.165.0"
+      issues:
+        - 710
+  enhancements: []
+  bug-fixes: []
+  security: []
