@@ -7,7 +7,7 @@ change_type: feature
 issues: [712]
 
 # A brief description of the change.  Surround your text with quotes ("") if it needs to start with a backtick (`).
-note: "Add `azureauthextension` to nrdot-collector and nrdot-collector-experimental"
+note: "Add `azureauthextension` to nrdot-collector-experimental"
 
 # (Optional) One or more lines of additional information to render under the primary note.
 # These lines will be padded with 2 spaces and then inserted directly into the document.
