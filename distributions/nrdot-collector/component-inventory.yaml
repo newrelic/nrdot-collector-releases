@@ -71,6 +71,7 @@ connectors:
   routingconnector: [Core]
 
 extensions:
+  azureauthextension: [DB]
   healthcheckextension: [Core]
   observer/dockerobserver: [OHI]
   observer/hostobserver: [OHI]
