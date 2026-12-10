@@ -93,15 +93,15 @@ jobs:
 
       - name: Sync Fork
         run: |
-          gh repo sync otelcomm-bot/docs-website -b develop --force --source newrelic/docs-website
+          gh repo sync svc-agent-control/docs-website -b develop --force --source newrelic/docs-website
         env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
           
       - name: Checkout target repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          repository: otelcomm-bot/docs-website
-          token: ${{ secrets.RELEASE_TOKEN }}
+          repository: svc-agent-control/docs-website
+          token: ${{ secrets.AC_BOT_TOKEN }}
           path: docs-website
           fetch-depth: 1
           ref: develop
@@ -109,7 +109,7 @@ jobs:
 
       - name: Setup ENV
         env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
         run: |
           version="${{ github.event.release.tag_name }}"
           release_date=$(date -u -d "${{ github.event.release.published_at }}" +"%Y-%m-%d")
@@ -146,7 +146,7 @@ jobs:
       - name: Issue PR
         if: ${{ !env.ACT }}
         env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
         run: |
           cat > pr-body.txt <<EOF
           Add release notes for NRDOT ${{ env.version }}
@@ -158,5 +158,5 @@ jobs:
             --title "Add release notes for NRDOT ${{ env.version }}" \
             --repo newrelic/docs-website \
             --base develop \
-            --head otelcomm-bot:${{ env.branch }} \
+            --head svc-agent-control:${{ env.branch }} \
             --body-file pr-body.txt

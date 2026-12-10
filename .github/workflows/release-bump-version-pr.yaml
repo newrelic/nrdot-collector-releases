@@ -26,8 +26,8 @@ jobs:
         if: ${{ !env.ACT }}
         uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd # v7
         with:
-          gpg_private_key: ${{ secrets.OTELCOMM_BOT_GPG_PRIVATE_KEY_BASE64 }}
-          passphrase: ${{ secrets.OTELCOMM_BOT_GPG_PASSPHRASE }}
+          gpg_private_key: ${{ secrets.AC_BOT_GPG_PRIVATE_KEY_BASE64 }}
+          passphrase: ${{ secrets.AC_BOT_GPG_PASSPHRASE }}
           git_user_signingkey: true
           git_commit_gpgsign: true
           git_config_global: true
@@ -66,7 +66,7 @@ jobs:
       - name: Issue PR
         if: ${{ !env.ACT }}
         env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
         run: |
           gh pr create \
             --title "chore: bump to ${{ inputs.new_version }}" \

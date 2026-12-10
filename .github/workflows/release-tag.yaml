@@ -80,12 +80,12 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0 # required for tag metadata
-          token: ${{ secrets.RELEASE_TOKEN }} # Uses a PAT to ensure subsequent workflows get triggered
+          token: ${{ secrets.AC_BOT_TOKEN }} # Uses a PAT to ensure subsequent workflows get triggered
       - name: Import GPG key
         uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd # v7
         with:
-          gpg_private_key: ${{ secrets.OTELCOMM_BOT_GPG_PRIVATE_KEY_BASE64 }}
-          passphrase: ${{ secrets.OTELCOMM_BOT_GPG_PASSPHRASE }}
+          gpg_private_key: ${{ secrets.AC_BOT_GPG_PRIVATE_KEY_BASE64 }}
+          passphrase: ${{ secrets.AC_BOT_GPG_PASSPHRASE }}
           git_user_signingkey: true
           git_commit_gpgsign: true          
       - name: Create and push tag
