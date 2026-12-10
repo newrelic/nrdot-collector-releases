@@ -10,3 +10,11 @@
   enhancements: []
   bug-fixes: []
   security: []
+0.0.0-test-rotate-bot:
+  features:
+    - summary: "Add `azureauthextension` to nrdot-collector-experimental"
+      issues:
+        - 712
+  enhancements: []
+  bug-fixes: []
+  security: []

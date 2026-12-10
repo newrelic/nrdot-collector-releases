@@ -2,6 +2,14 @@
 
 <!-- next version -->
 
+## 0.0.0-test-rotate-bot
+
+### Features
+
+- Add `azureauthextension` to nrdot-collector-experimental (#712)
+
+<!-- previous-version -->
+
 ## 2.10.0
 
 ### Features
