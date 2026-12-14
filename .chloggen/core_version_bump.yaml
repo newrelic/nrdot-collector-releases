@@ -1,0 +1,4 @@
+change_type: feature
+issues: [719]
+note: Bump otel component versions from v0.165.0 to v0.166.0
+subtext:
