@@ -10,3 +10,18 @@
   enhancements: []
   bug-fixes: []
   security: []
+2.11.0:
+  features:
+    - summary: "Bump `nrmysqlreceiver`, `nroracledbreceiver`, `nrpostgresqlreceiver` and `nrsqlserverreceiver` to v0.166.0"
+      description: '- For the list of changes to these components, refer to [their changelog](https://github.com/newrelic-forks/opentelemetry-collector-contrib/blob/receiver/nrsqlserverreceiver/v0.166.0/NR_CHANGELOG.md).'
+      issues:
+        - 719
+    - summary: "Bump otel component versions from v0.165.0 to v0.166.0"
+      issues:
+        - 719
+    - summary: "Add `azureauthextension` to nrdot-collector-experimental"
+      issues:
+        - 712
+  enhancements: []
+  bug-fixes: []
+  security: []
