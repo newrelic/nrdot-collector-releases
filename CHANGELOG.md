@@ -2,6 +2,10 @@
 
 <!-- next version -->
 
+## 2.11.1
+
+<!-- previous-version -->
+
 ## 2.11.0
 
 ### Features
