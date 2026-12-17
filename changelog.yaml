@@ -34,3 +34,11 @@
   enhancements: []
   bug-fixes: []
   security: []
+2.12.0:
+  features:
+    - summary: "Add `awsiamdbauthextension` to nrdot-collector"
+      issues:
+        - 724
+  enhancements: []
+  bug-fixes: []
+  security: []

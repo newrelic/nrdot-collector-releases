@@ -2,6 +2,14 @@
 
 <!-- next version -->
 
+## 2.12.0
+
+### Features
+
+- Add `awsiamdbauthextension` to nrdot-collector (#724)
+
+<!-- previous-version -->
+
 ## 2.11.1
 
 ### Features
