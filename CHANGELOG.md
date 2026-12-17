@@ -2,6 +2,15 @@
 
 <!-- next version -->
 
+## 2.11.1
+
+### Features
+
+- Bump `nrmysqlreceiver`, `nroracledbreceiver`, `nrpostgresqlreceiver` and `nrsqlserverreceiver` to v0.166.1 (#722)
+  - For the list of changes to these components, refer to [their changelog](https://github.com/newrelic-forks/opentelemetry-collector-contrib/blob/receiver/nrsqlserverreceiver/v0.166.1/NR_CHANGELOG.md).
+
+<!-- previous-version -->
+
 ## 2.11.0
 
 ### Features
