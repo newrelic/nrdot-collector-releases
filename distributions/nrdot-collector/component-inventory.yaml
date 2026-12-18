@@ -60,6 +60,7 @@ processors:
   metricsgenerationprocessor: [k8s, ATP, OHI]
   metricstransformprocessor: [Core]
   nrserviceidprocessor: [eBPF]
+  profilevalueprocessor: [eBPF]
   resourcedetectionprocessor: [Core]
   resourceprocessor: [k8s, Gateway]
   spanprocessor: [Gateway]

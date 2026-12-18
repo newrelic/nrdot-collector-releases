@@ -28,6 +28,14 @@ Distributed under the following license(s):
 
 
 
+## [github.com/manoj-k2/opentelemetry-collector-contrib/processor/profilevalueprocessor](https://github.com/manoj-k2/opentelemetry-collector-contrib)
+
+Distributed under the following license(s):
+
+* Apache-2.0
+
+
+
 ## [github.com/newrelic-forks/opentelemetry-collector-contrib/receiver/nrmysqlreceiver](https://github.com/newrelic-forks/opentelemetry-collector-contrib)
 
 Distributed under the following license(s):
