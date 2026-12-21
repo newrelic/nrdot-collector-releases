@@ -1,5 +1,5 @@
 change_type: feature
-issues: []
+issues: [726]
 note: "Add `windowsperfcountersreceiver` to nrdot-collector-experimental"
 subtext: |
   The receiver is Windows only and beta for metrics. It collects Windows Performance Counters, for example processor, memory, disk and network counters.
