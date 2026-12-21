@@ -1,5 +1,5 @@
 change_type: feature
-issues: [0]
+issues: [727]
 note: "Add `windowseventlogreceiver` to nrdot-collector-experimental"
 subtext: |
   The receiver is Windows only and beta for logs. It reads Windows Event Log channels such as Application, System and Security.
