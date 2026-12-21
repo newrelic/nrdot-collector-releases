@@ -24,6 +24,7 @@ receivers:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/receivercreator v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/redisreceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/sqlqueryreceiver v0.166.0
+  - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/windowseventlogreceiver v0.166.0
   - gomod: github.com/newrelic-forks/opentelemetry-collector-contrib/receiver/nrmysqlreceiver v0.166.1
   - gomod: github.com/newrelic-forks/opentelemetry-collector-contrib/receiver/nroracledbreceiver v0.166.1
   - gomod: github.com/newrelic-forks/opentelemetry-collector-contrib/receiver/nrpostgresqlreceiver v0.166.1
