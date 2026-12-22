@@ -2,6 +2,44 @@
 
 <!-- next version -->
 
+## 2.12.0
+
+### Features
+
+- Add `awsiamdbauthextension` to nrdot-collector (#724)
+
+<!-- previous-version -->
+
+## 2.11.1
+
+### Features
+
+- Bump `nrmysqlreceiver`, `nroracledbreceiver`, `nrpostgresqlreceiver` and `nrsqlserverreceiver` to v0.166.1 (#722)
+  - For the list of changes to these components, refer to [their changelog](https://github.com/newrelic-forks/opentelemetry-collector-contrib/blob/receiver/nrsqlserverreceiver/v0.166.1/NR_CHANGELOG.md).
+
+<!-- previous-version -->
+
+## 2.11.0
+
+### Features
+
+- Add `azureauthextension` to nrdot-collector-experimental (#712)
+- Bump otel component versions from v0.165.0 to v0.166.0 (#719)
+- Bump `nrmysqlreceiver`, `nroracledbreceiver`, `nrpostgresqlreceiver` and `nrsqlserverreceiver` to v0.166.0 (#719)
+  - For the list of changes to these components, refer to [their changelog](https://github.com/newrelic-forks/opentelemetry-collector-contrib/blob/receiver/nrsqlserverreceiver/v0.166.0/NR_CHANGELOG.md).
+
+<!-- previous-version -->
+
+## 2.10.0
+
+### Features
+
+- Bump otel component versions from v0.164.0 to v0.165.0 (#710)
+- Bump `nrmysqlreceiver`, `nroracledbreceiver`, `nrpostgresqlreceiver` and `nrsqlserverreceiver` to v0.165.2 (#710)
+  - For the list of changes to these components, refer to [their changelog](https://github.com/newrelic-forks/opentelemetry-collector-contrib/blob/receiver/nrsqlserverreceiver/v0.165.2/NR_CHANGELOG.md).
+
+<!-- previous-version -->
+
 ## 2.9.0
 
 ### Features

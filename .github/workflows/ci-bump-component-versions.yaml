@@ -19,14 +19,14 @@ jobs:
           uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
           with:
             fetch-depth: 0 # required for tag metadata
-            token: ${{ secrets.RELEASE_TOKEN }}
+            token: ${{ secrets.AC_BOT_TOKEN }}
 
         - name: Import GPG key
           if: ${{ !env.ACT }}
           uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd # v7
           with:
-            gpg_private_key: ${{ secrets.OTELCOMM_BOT_GPG_PRIVATE_KEY_BASE64 }}
-            passphrase: ${{ secrets.OTELCOMM_BOT_GPG_PASSPHRASE }}
+            gpg_private_key: ${{ secrets.AC_BOT_GPG_PRIVATE_KEY_BASE64 }}
+            passphrase: ${{ secrets.AC_BOT_GPG_PASSPHRASE }}
             git_user_signingkey: true
             git_commit_gpgsign: true
 
@@ -146,7 +146,7 @@ jobs:
         - name: Issue PR
           if: ${{ !env.ACT && steps.bump_component_versions.outputs.has_changes == 'true' }}
           env:
-            GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+            GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
           run: |
             if [[ "${{ env.current_beta_core }}" == "${{ env.next_beta_core }}" ]]; then
               pr_title="feat: Bump nr-prefixed components to ${{ steps.fetch_dep_versions.outputs.nr_fork_matching }}"
@@ -209,14 +209,14 @@ jobs:
           id: add_changelog_entry
           if: ${{ steps.bump_component_versions.outputs.has_changes == 'true' }}
           env:
-            GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+            GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
           run: |
             ./scripts/release/generate-version-bump-chlog.sh -c "${{ env.current_beta_core }}" -n "${{ env.next_beta_core }}" -r "${{ env.current_beta_fork }}" -f "${{ steps.fetch_dep_versions.outputs.nr_fork_matching }}"
 
         - name: Commit changelog entry
           if: ${{ !env.ACT && steps.bump_component_versions.outputs.has_changes == 'true' }}
           env:
-            GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+            GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
           run: |
             git add .chloggen/
             git commit -S -m "chore: add changelog entry for otel component version bump"
