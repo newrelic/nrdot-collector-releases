@@ -43,6 +43,7 @@ receivers:
   receivercreator: [OHI]
   redisreceiver: [OHI-redis]
   sqlqueryreceiver: [DB]
+  windowsperfcountersreceiver: [Host]
 
 processors:
   adaptivetelemetryprocessor: [ATP]
