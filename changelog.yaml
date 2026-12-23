@@ -42,3 +42,12 @@
   enhancements: []
   bug-fixes: []
   security: []
+2.13.0:
+  features:
+    - summary: "Bump `nrmysqlreceiver`, `nroracledbreceiver`, `nrpostgresqlreceiver` and `nrsqlserverreceiver` to v0.166.2"
+      description: '- For the list of changes to these components, refer to [their changelog](https://github.com/newrelic-forks/opentelemetry-collector-contrib/blob/receiver/nrsqlserverreceiver/v0.166.2/NR_CHANGELOG.md).'
+      issues:
+        - 728
+  enhancements: []
+  bug-fixes: []
+  security: []
