@@ -28,7 +28,7 @@ Distributed under the following license(s):
 
 
 
-## [github.com/manoj-k2/opentelemetry-collector-contrib/processor/profilevalueprocessor](https://github.com/manoj-k2/opentelemetry-collector-contrib)
+## [github.com/harshit-ap/opentelemetry-collector-contrib/processor/profilevalueprocessor](https://github.com/harshit-ap/opentelemetry-collector-contrib)
 
 Distributed under the following license(s):
 

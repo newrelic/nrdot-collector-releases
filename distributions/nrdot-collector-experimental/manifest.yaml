@@ -79,15 +79,15 @@ replaces:
   # Why: Fixes CVE-2026-78661; can be removed when contrib and core components pull in >= v0.62.0
   - golang.org/x/net v0.61.0 => golang.org/x/net v0.62.0
   # Why: nrserviceid (NR-642957) is not released in newrelic-forks yet. The modules are pinned to the branch
-  # manoj-k2/NR-640559/drop-unidentified-profiles (commit af25dfa87): hsinghlodha/NR-642957/nr-service-id-extension
-  # plus drop_unidentified_profiles (NR-640559). It targets collector v0.162.0.
+  # hsinghlodha/NR-642957/nr-service-id-extension (commit d910269a0, head of newrelic-forks/opentelemetry-collector-contrib
+  # PR #353), which includes drop_unidentified_profiles (NR-640559). It targets collector v0.162.0.
   # The gomod version v0.166.1 above is a placeholder (no such tag yet); these replaces override it.
   # Remove these three replaces once newrelic-forks tags the modules, and set the gomod versions above to that tag.
-  - github.com/newrelic-forks/opentelemetry-collector-contrib/extension/nrserviceidextension => github.com/harshit-ap/opentelemetry-collector-contrib/extension/nrserviceidextension v0.0.0-20261217130405-af25dfa8766d
-  - github.com/newrelic-forks/opentelemetry-collector-contrib/processor/nrserviceidprocessor => github.com/harshit-ap/opentelemetry-collector-contrib/processor/nrserviceidprocessor v0.0.0-20261217130405-af25dfa8766d
-  - github.com/newrelic-forks/opentelemetry-collector-contrib/pkg/nrserviceid => github.com/harshit-ap/opentelemetry-collector-contrib/pkg/nrserviceid v0.0.0-20261217130405-af25dfa8766d
-  # Why: profilevalue (NR-640559) is not released in newrelic-forks yet. The module is pinned to the branch
-  # manoj-k2/NR-640559/profilevalue-processor (commit bf2e3dbe7), which targets collector v0.162.0.
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/extension/nrserviceidextension => github.com/harshit-ap/opentelemetry-collector-contrib/extension/nrserviceidextension v0.0.0-20261230063439-d910269a0fdc
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/processor/nrserviceidprocessor => github.com/harshit-ap/opentelemetry-collector-contrib/processor/nrserviceidprocessor v0.0.0-20261230063439-d910269a0fdc
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/pkg/nrserviceid => github.com/harshit-ap/opentelemetry-collector-contrib/pkg/nrserviceid v0.0.0-20261230063439-d910269a0fdc
+  # Why: profilevalue (NR-640559) is not released in newrelic-forks yet. The module is pinned to the same branch
+  # and commit as nrserviceid above (PR #353 head d910269a0), which targets collector v0.162.0.
   # The gomod version v0.166.1 above is a placeholder (no such tag yet); this replace overrides it.
   # Remove this replace once newrelic-forks tags the module, and set the gomod version above to that tag.
-  - github.com/newrelic-forks/opentelemetry-collector-contrib/processor/profilevalueprocessor => github.com/manoj-k2/opentelemetry-collector-contrib/processor/profilevalueprocessor v0.0.0-20261216163059-bf2e3dbe7f9d
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/processor/profilevalueprocessor => github.com/harshit-ap/opentelemetry-collector-contrib/processor/profilevalueprocessor v0.0.0-20261230063439-d910269a0fdc
