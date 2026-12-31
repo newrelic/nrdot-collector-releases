@@ -6,6 +6,7 @@ dist:
   output_path: ./_build
 receivers:
   - gomod: go.opentelemetry.io/collector/receiver/otlpreceiver v0.166.0
+  - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/apachereceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/awsecscontainermetricsreceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/dockerstatsreceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/elasticsearchreceiver v0.166.0
@@ -16,6 +17,8 @@ receivers:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/kafkametricsreceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/kafkareceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/kubeletstatsreceiver v0.166.0
+  - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/memcachedreceiver v0.166.0
+  - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/mongodbreceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/nginxreceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/rabbitmqreceiver v0.166.0
@@ -42,6 +45,8 @@ processors:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/tailsamplingprocessor v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/transformprocessor v0.166.0
   - gomod: github.com/newrelic/nrdot-collector-components/processor/adaptivetelemetryprocessor v0.166.0
+  - gomod: github.com/newrelic-forks/opentelemetry-collector-contrib/processor/nrserviceidprocessor v0.166.1
+  - gomod: github.com/newrelic-forks/opentelemetry-collector-contrib/processor/profilevalueprocessor v0.166.1
 exporters:
   - gomod: go.opentelemetry.io/collector/exporter/debugexporter v0.166.0
   - gomod: go.opentelemetry.io/collector/exporter/otlpexporter v0.166.0
@@ -55,6 +60,7 @@ extensions:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/healthcheckextension v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/observer/hostobserver v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/observer/k8sobserver v0.166.0
+  - gomod: github.com/newrelic-forks/opentelemetry-collector-contrib/extension/nrserviceidextension v0.166.1
 providers:
   - gomod: go.opentelemetry.io/collector/confmap/provider/envprovider v1.72.0
   - gomod: go.opentelemetry.io/collector/confmap/provider/fileprovider v1.72.0
@@ -68,3 +74,16 @@ providers:
 replaces:
   # Why: Fixes CVE-2026-78661; can be removed when contrib and core components pull in >= v0.62.0
   - golang.org/x/net v0.61.0 => golang.org/x/net v0.62.0
+  # Why: nrserviceid (NR-642957) is not released in newrelic-forks yet. The modules are pinned to the branch
+  # hsinghlodha/NR-642957/nr-service-id-extension (commit d910269a0, head of newrelic-forks/opentelemetry-collector-contrib
+  # PR #353), which includes drop_unidentified_profiles (NR-640559). It targets collector v0.162.0.
+  # The gomod version v0.166.1 above is a placeholder (no such tag yet); these replaces override it.
+  # Remove these three replaces once newrelic-forks tags the modules, and set the gomod versions above to that tag.
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/extension/nrserviceidextension => github.com/harshit-ap/opentelemetry-collector-contrib/extension/nrserviceidextension v0.0.0-20261230063439-d910269a0fdc
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/processor/nrserviceidprocessor => github.com/harshit-ap/opentelemetry-collector-contrib/processor/nrserviceidprocessor v0.0.0-20261230063439-d910269a0fdc
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/pkg/nrserviceid => github.com/harshit-ap/opentelemetry-collector-contrib/pkg/nrserviceid v0.0.0-20261230063439-d910269a0fdc
+  # Why: profilevalue (NR-640559) is not released in newrelic-forks yet. The module is pinned to the same branch
+  # and commit as nrserviceid above (PR #353 head d910269a0), which targets collector v0.162.0.
+  # The gomod version v0.166.1 above is a placeholder (no such tag yet); this replace overrides it.
+  # Remove this replace once newrelic-forks tags the module, and set the gomod version above to that tag.
+  - github.com/newrelic-forks/opentelemetry-collector-contrib/processor/profilevalueprocessor => github.com/harshit-ap/opentelemetry-collector-contrib/processor/profilevalueprocessor v0.0.0-20261230063439-d910269a0fdc

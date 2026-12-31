@@ -12,6 +12,30 @@ can be found at https://github.com/newrelic/nrdot-collector-releases.
 
 
 
+## [github.com/harshit-ap/opentelemetry-collector-contrib/extension/nrserviceidextension](https://github.com/harshit-ap/opentelemetry-collector-contrib)
+
+Distributed under the following license(s):
+
+* Apache-2.0
+
+
+
+## [github.com/harshit-ap/opentelemetry-collector-contrib/processor/nrserviceidprocessor](https://github.com/harshit-ap/opentelemetry-collector-contrib)
+
+Distributed under the following license(s):
+
+* Apache-2.0
+
+
+
+## [github.com/harshit-ap/opentelemetry-collector-contrib/processor/profilevalueprocessor](https://github.com/harshit-ap/opentelemetry-collector-contrib)
+
+Distributed under the following license(s):
+
+* Apache-2.0
+
+
+
 ## [github.com/newrelic-forks/opentelemetry-collector-contrib/receiver/nrmysqlreceiver](https://github.com/newrelic-forks/opentelemetry-collector-contrib)
 
 Distributed under the following license(s):
@@ -236,6 +260,14 @@ Distributed under the following license(s):
 
 
 
+## [github.com/open-telemetry/opentelemetry-collector-contrib/receiver/apachereceiver](https://github.com/open-telemetry/opentelemetry-collector-contrib)
+
+Distributed under the following license(s):
+
+* Apache-2.0
+
+
+
 ## [github.com/open-telemetry/opentelemetry-collector-contrib/receiver/awsecscontainermetricsreceiver](https://github.com/open-telemetry/opentelemetry-collector-contrib)
 
 Distributed under the following license(s):
@@ -325,6 +357,22 @@ Distributed under the following license(s):
 
 
 ## [github.com/open-telemetry/opentelemetry-collector-contrib/receiver/kubeletstatsreceiver](https://github.com/open-telemetry/opentelemetry-collector-contrib)
+
+Distributed under the following license(s):
+
+* Apache-2.0
+
+
+
+## [github.com/open-telemetry/opentelemetry-collector-contrib/receiver/memcachedreceiver](https://github.com/open-telemetry/opentelemetry-collector-contrib)
+
+Distributed under the following license(s):
+
+* Apache-2.0
+
+
+
+## [github.com/open-telemetry/opentelemetry-collector-contrib/receiver/mongodbreceiver](https://github.com/open-telemetry/opentelemetry-collector-contrib)
 
 Distributed under the following license(s):
 

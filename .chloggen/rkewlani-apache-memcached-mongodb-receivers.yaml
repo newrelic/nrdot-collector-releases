@@ -1,0 +1,4 @@
+change_type: feature
+issues: []
+note: "Add `apachereceiver`, `memcachedreceiver` and `mongodbreceiver` to nrdot-collector"
+subtext:

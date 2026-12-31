@@ -20,8 +20,10 @@
 #   OHI-<name> - On-Host Integration specific to a product (e.g. OHI-kafka for Kafka monitoring)
 #   DB         - Database Monitoring (shared infrastructure used across multiple database products)
 #   DB-<name>  - Database Monitoring specific to a database product (e.g. DB-sqlserver for SQL Server monitoring)
+#   eBPF       - eBPF agent (service identity for telemetry from the eBPF agent, eBPF profiler, and OBI)
 
 receivers:
+  apachereceiver: [OHI-apache]
   awsecscontainermetricsreceiver: [OHI-ecs]
   dockerstatsreceiver: [OHI-docker]
   elasticsearchreceiver: [OHI-elasticsearch]
@@ -32,6 +34,8 @@ receivers:
   kafkametricsreceiver: [OHI-kafka]
   kafkareceiver: [OHI-kafka]
   kubeletstatsreceiver: [OHI, k8s]
+  memcachedreceiver: [OHI-memcached]
+  mongodbreceiver: [OHI-mongodb]
   nginxreceiver: [OHI-nginx]
   nrmysqlreceiver: [DB-mysql]
   nroracledbreceiver: [DB-oracle]
@@ -55,6 +59,8 @@ processors:
   memorylimiterprocessor: [Core]
   metricsgenerationprocessor: [k8s, ATP, OHI]
   metricstransformprocessor: [Core]
+  nrserviceidprocessor: [eBPF]
+  profilevalueprocessor: [eBPF]
   resourcedetectionprocessor: [Core]
   resourceprocessor: [k8s, Gateway]
   spanprocessor: [Gateway]
@@ -73,6 +79,7 @@ connectors:
 extensions:
   dbauth/awsiamdbauthextension: [DB-mysql, DB-postgresql]
   healthcheckextension: [Core]
+  nrserviceidextension: [eBPF]
   observer/dockerobserver: [OHI]
   observer/hostobserver: [OHI]
   observer/k8sobserver: [OHI]
